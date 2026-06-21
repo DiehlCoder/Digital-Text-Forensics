@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook operational noise (CRITICAL)
+# Jupyter automatically creates hidden background backups every few minutes.
+# If you don't ignore these, your Git history will be flooded with messy JSON diffs.
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# VS Code environment state
+# This prevents uploading your personal local window layout and history to GitHub.
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Local Data Protection Guardrail
+# Even though we are using kagglehub, if you ever accidentally drop a raw 
+# data download into your project folder, this rule blocks Git from freezing.
+*.csv
+*.zip
+*.tar.gz
+*.json
